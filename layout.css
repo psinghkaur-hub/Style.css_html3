@@ -182,3 +182,25 @@ body {font-family: Arial, sans-serif;
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+/* 9. Móvil */
+
+@media (max-width: 600px) {
+    .app-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
